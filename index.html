@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arte Echo Empaque</title>
+
+<!-- SEO básico -->
+<meta name="description" content="Empaques personalizados para empresas y emprendimientos.">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+
+<header class="header">
+<div class="container nav-container">
+
+<div class="logo">
+Arte Echo <span>Empaque</span>
+</div>
+
+<nav class="nav">
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#catalogo">Catálogo</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+<div class="hero-content">
+<h1>Empaques que hacen destacar tu marca</h1>
+<p>Diseños personalizados y profesionales para tu negocio.</p>
+<button class="btn-primary" onclick="abrirWhatsApp()">
+Solicitar información
+</button>
+</div>
+</section>
+
+<!-- CATALOGO -->
+<section class="section catalogo" id="catalogo">
+<div class="container">
+
+<h2>Nuestro catálogo</h2>
+
+<div class="grid-catalogo">
+
+<div class="producto">
+<img src="img/caja_exa.jpeg" alt="">
+<h3>Cajas personalizadas</h3>
+<p>Empaques diseñados para tu marca.</p>
+<button onclick="cotizarProducto('Cajas personalizadas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/cajas_divisiones.jpeg" alt="">
+<h3>Cajas personalizadas</h3>
+<p>Empaques diseñados para tu marca.</p>
+<button onclick="cotizarProducto('Cajas personalizadas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_navidad.jpeg" alt="">
+<h3>Cajas personalizadas</h3>
+<p>Empaques diseñados para tu marca.</p>
+<button onclick="cotizarProducto('Cajas personalizadas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_larga.jpeg" alt="">
+<h3>Cajas personalizadas</h3>
+<p>Empaques diseñados para tu marca.</p>
+<button onclick="cotizarProducto('Cajas personalizadas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_verde.jpeg" alt="">
+<h3>Cajas personalizadas</h3>
+<p>Empaques diseñados para tu marca.</p>
+<button onclick="cotizarProducto('Cajas personalizadas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_cilindrica.jpeg" alt="">
+<h3>Bolsas premium</h3>
+<p>Opciones sostenibles para tu negocio.</p>
+<button onclick="cotizarProducto('Bolsas ecológicas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_cinta.jpeg" alt="">
+<h3>Bolsas premium</h3>
+<p>Opciones sostenibles para tu negocio.</p>
+<button onclick="cotizarProducto('Bolsas ecológicas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_amarilla.jpeg" alt="">
+<h3>Bolsas premium</h3>
+<p>Opciones sostenibles para tu negocio.</p>
+<button onclick="cotizarProducto('Bolsas ecológicas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/bolsa.jpeg" alt="">
+<h3>Bolsas premium</h3>
+<p>Opciones sostenibles para tu negocio.</p>
+<button onclick="cotizarProducto('Bolsas ecológicas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_prestige.jpeg" alt="">
+<h3>Bolsas premium</h3>
+<p>Opciones sostenibles para tu negocio.</p>
+<button onclick="cotizarProducto('Bolsas ecológicas')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja_army.jpeg" alt="">
+<h3>Empaques premium</h3>
+<p>Ideal para productos exclusivos.</p>
+<button onclick="cotizarProducto('Empaques premium')">
+Cotizar
+</button>
+</div>
+
+<div class="producto">
+<img src="img/caja roja.jpeg" alt="">
+<h3>Diseño personalizado</h3>
+<p>Empaques únicos.</p>
+<button onclick="cotizarProducto('Diseño personalizado')">
+Cotizar
+</button>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="section" id="nosotros">
+<div class="container about">
+
+<div>
+<h2>Sobre nuestra empresa</h2>
+<p>
+En <strong>Arte Echo Empaque</strong> nos especializamos en la creación de empaques innovadores y personalizados para
+empresas, emprendimientos y eventos. Potenciamos la imagen de tu marca con soluciones únicas y de alta calidad.
+
+Nuestras cajas pueden personalizarse completamente según tu preferencia: color, tamaño, forma, materiales y acabados,
+adaptándonos a cada detalle para lograr un empaque exclusivo.
+</p>
+
+<a href="https://api.whatsapp.com/send/?phone=573106299614" class="btn-primary">
+Contactar asesor
+</a>
+</div>
+
+<img src="img/loga_AEE.jpeg" alt="Empresa de empaques">
+
+</div>
+</section>
+
+
+
+<!-- CONTACTO -->
+<section class="section contacto" id="contacto">
+<div class="container">
+
+<h2>Solicita información</h2>
+
+<form id="formulario">
+
+<input type="text" id="nombre" placeholder="Nombre" required>
+<input type="email" id="correo" placeholder="Correo" required>
+<textarea id="mensaje" placeholder="Cuéntanos qué necesitas"></textarea>
+
+<button type="submit" class="btn-primary">
+Enviar por WhatsApp
+</button>
+
+</form>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Arte Echo Empaque</p>
+</footer>
+
+<!-- BOTON WHATSAPP -->
+<div class="whatsapp-btn" onclick="abrirWhatsApp()">
+💬
+</div>
+
+<!-- JavaScript -->
+<script src="/scrip.js"></script>
+
+</body>
+</html>

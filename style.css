@@ -1,0 +1,326 @@
+:root{
+  --color-amarillo:#FFC107;
+  --color-amarillo-hover:#ffb300;
+  --color-blanco:#ffffff;
+  --color-gris:#f5f5f5;
+  --color-texto:#222;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+  color:var(--color-texto);
+  background:var(--color-gris);
+}
+
+/* ===== CONTENEDOR GENERAL ===== */
+.container{
+  width:95%;
+  max-width:1400px;
+  margin:auto;
+  padding:20px;
+}
+
+/* ===== HEADER ===== */
+.header{
+  position:fixed;
+  width:100%;
+  background:white;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  z-index:1000;
+}
+
+.nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-weight:600;
+  font-size:22px;
+}
+
+.logo span{
+  color:var(--color-amarillo);
+}
+
+.nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+.nav a:hover{
+  color:var(--color-amarillo);
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  height:60vh; /* reducido para que no ocupe toda la pantalla */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: cambio-fondo 24s infinite;
+  z-index: -1;
+  filter: brightness(0.4);
+}
+
+@keyframes cambio-fondo {
+  0%   { background-image: url('img/caja\ roja.jpeg'); }
+  25%  { background-image: url('img/caja_army.jpeg'); }
+  50%  { background-image: url('img/caja_navidad.jpeg'); }
+  75%  { background-image: url('img/cajas_divisiones.jpeg'); }
+  100% { background-image: url('img/caja_prestige.jpeg'); }
+}
+
+.hero h1 {
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+/* ===== BOTON ===== */
+.btn-primary{
+  background: var(--color-amarillo);
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 500;
+  display: inline-block;
+  text-decoration: none;
+  color: black;
+  margin-top: 20px;
+  transition:0.3s;
+}
+
+.btn-primary:hover{
+  background:var(--color-amarillo-hover);
+}
+
+/* ===== SECCIONES ===== */
+.section{
+  padding:90px 0;
+}
+
+.catalogo{
+  background:var(--color-gris);
+}
+
+/* ===== ABOUT ===== */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+
+  background-color: #ddd;  /* fondo gris más oscuro */
+  padding: 40px 30px;      /* espacio interno */
+  border-radius: 12px;     /* bordes redondeados */
+}
+
+.about img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* ===== GRID CATALOGO (ESTILO AMAZON) ===== */
+.grid-catalogo{
+  display:grid;
+  grid-template-columns: repeat(6, minmax(250px, 1fr)); /* productos más anchos */
+  gap:30px; /* un poco más de espacio entre productos */
+  margin-top:30px;
+  justify-content: center;
+}
+
+.producto{
+  background:white;
+  padding:18px; /* un poco más de padding */
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+  text-align:left;
+  transition:all 0.25s ease;
+  cursor:pointer;
+  border:1px solid transparent;
+  max-width: 270px; /* ancho más grande */
+  width: 100%;
+}
+
+.producto:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.12);
+  border:1px solid #e5e5e5;
+}
+
+/* ===== IMAGEN ===== */
+.producto img{
+  width:100%;
+  height:220px; /* imagen más grande */
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:10px;
+  transition:0.3s;
+}
+
+.producto:hover img{
+  transform:scale(1.03);
+}
+
+/* ===== TEXTO ===== */
+.producto h3{
+  font-size:16px;
+  margin-bottom:5px;
+  font-weight:600;
+}
+
+.producto p{
+  font-size:13px;
+  color:#666;
+  margin-bottom:10px;
+}
+
+/* ===== BOTON PRODUCTO ===== */
+.producto button{
+  width:100%;
+  background:black;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.producto button:hover{
+  background:#333;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* ===== WHATSAPP ===== */
+.whatsapp-btn{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:#25D366;
+  color:white;
+  padding:16px;
+  border-radius:50%;
+  cursor:pointer;
+  font-size:22px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1200px){
+  .grid-catalogo{
+    grid-template-columns: repeat(4, minmax(220px, 1fr));
+  }
+}
+
+@media(max-width:900px){
+  .about{
+    grid-template-columns:1fr;
+  }
+
+  .hero h1{
+    font-size:32px;
+  }
+
+  .grid-catalogo{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:600px){
+  .grid-catalogo{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== FORMULARIO ELEGANTE ===== */
+#formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* espacio entre campos */
+  max-width: 600px;
+  margin: 0 auto; /* centra el formulario */
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+#formulario input,
+#formulario textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+#formulario input:focus,
+#formulario textarea:focus {
+  outline: none;
+  border-color: var(--color-amarillo);
+  box-shadow: 0 0 8px rgba(255,193,7,0.3);
+}
+
+#formulario textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+#formulario button {
+  background: var(--color-amarillo);
+  color: #000;
+  font-weight: 500;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+#formulario button:hover {
+  background: var(--color-amarillo-hover);
+}
+
+/* ===== RESPONSIVE FORM ===== */
+@media(max-width:600px){
+  #formulario {
+    padding: 20px;
+  }
+}
